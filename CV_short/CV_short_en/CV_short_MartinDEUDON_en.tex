@@ -1,0 +1,188 @@
+%%%%%%%%%%%%%%%%%
+% English translation of the CV originally in French
+% Template: AltaCV by LianTze Lim
+%%%%%%%%%%%%%%%%
+
+\documentclass[10pt,a4paper,ragged2e,withhyper]{altacv}
+
+\geometry{left=1.25cm,right=1.25cm,top=1.5cm,bottom=1.5cm,columnsep=1.2cm}
+
+\usepackage{paracol}
+
+\iftutex 
+\setmainfont{Roboto Slab}
+\setsansfont{Lato}
+\renewcommand{\familydefault}{\sfdefault}
+\else
+\usepackage[rm]{roboto}
+\usepackage[defaultsans]{lato}
+\renewcommand{\familydefault}{\sfdefault}
+\fi
+
+\definecolor{SlateGrey}{HTML}{2E2E2E}
+\definecolor{LightGrey}{HTML}{666666}
+\definecolor{DarkPastelRed}{HTML}{450808}
+\definecolor{PastelRed}{HTML}{8F0D0D}
+\definecolor{GoldenEarth}{HTML}{E7D192}
+\colorlet{name}{black}
+\colorlet{tagline}{PastelRed}
+\colorlet{heading}{DarkPastelRed}
+\colorlet{headingrule}{GoldenEarth}
+\colorlet{subheading}{PastelRed}
+\colorlet{accent}{PastelRed}
+\colorlet{emphasis}{SlateGrey}
+\colorlet{body}{LightGrey}
+
+\renewcommand{\namefont}{\Huge\rmfamily\bfseries}
+\renewcommand{\personalinfofont}{\footnotesize}
+\renewcommand{\cvsectionfont}{\LARGE\rmfamily\bfseries}
+\renewcommand{\cvsubsectionfont}{\large\bfseries}
+
+\renewcommand{\cvItemMarker}{{\small\textbullet}}
+\renewcommand{\cvRatingMarker}{\faCircle}
+
+\input{pubs-num.tex}
+\addbibresource{sample.bib}
+
+\begin{document}
+	\name{Martin Deudon}
+	\tagline{Machine Learning Engineer}
+	\photoR{2.9cm}{profile.jpg}
+	
+	\personalinfo{%
+		\email{martin.deudon@protonmail.com}
+		\phone{0782123398}
+		\location{Toulouse, FRANCE}
+		\linkedin{martin-deudon-122a1130}
+		\github{tinmarD}
+	}
+	
+	\makecvheader
+	
+	\columnratio{0.6}
+	\begin{paracol}{2}
+		
+		\cvsection{Experience}
+		
+		\cvevent{Computer Vision / Edge AI Engineer}{wiiCare}{Oct 2020 -- Dec 2024}{Toulouse}
+		Smart sensor-based solution detecting behavioral changes in dependent individuals, such as falls.
+		\begin{itemize}
+			\item Fall detection algorithm design
+			\item Technology watch on vision AI models
+			\item Optimization of AI models for embedded devices
+			\item Sensor management and monitoring
+			\item Development of a web and mobile application for tracking alerts and sensor state
+		\end{itemize}
+		
+		\divider
+		
+		\cvevent{Research Engineer}{CNRS UMR5549 CerCo}{Nov 2014 -- Feb 2019}{Toulouse}
+		Memory and Object/Scene Learning (MAOS)
+		
+		\textbf{Project EpiFar:} Epilepsy and Fast-Ripples
+		\begin{itemize}
+			\item EEG data analysis and processing
+			\item Automatic classification and recognition of EEG signals using machine learning
+			\item Development of a visualization and analysis interface for EEG signals
+		\end{itemize}
+		
+		\textbf{Project M4:} Memory Mechanisms in Man and Machine
+		\begin{itemize}
+			\item Modeling of spiking neural networks
+			\item Unsupervised learning via STDP (Spike Timing Dependent Plasticity)
+		\end{itemize}
+		
+		\divider
+		
+		\cvevent{Freelance Software Developer}{}{Oct 2013 -- Jun 2014}{}
+		Implementation of image processing algorithms using machine learning
+		\begin{itemize}
+			\item Automatic race bib number recognition
+			\item Background estimation in video sequences
+		\end{itemize}
+		
+		\medskip
+		
+		\cvsection{Skills}
+		
+		\wheelchart{1.5cm}{0.5cm}{%
+			6/8em/accent!30/Software Development,
+			3/8em/accent!40/Signal Processing,
+			8/8em/accent!60/{Machine \& Deep Learning},
+			2/10em/accent/Algorithms,
+			5/6em/accent!20/DevOps
+		}
+		
+		\newpage
+		
+		\switchcolumn
+		
+		\cvsection{Education}
+		
+		\cvevent{Engineering Degree}{Grenoble INP, Phelma}{2010 -- 2013}{}
+		Signal and Image Processing, Communication Systems, and Multimedia
+		
+		\divider
+		
+		\cvevent{Erasmus Semester}{Aalto University, Finland}{Sep 2012 -- Dec 2012}{}
+		
+		\divider
+		
+		\cvevent{Preparatory Classes (CPGE)}{Lycée A. R. Lesage, Vannes}{2007 -- 2010}{}
+		
+		\cvsection{Personal Qualities}
+		
+		{\LaTeXraggedright
+			\cvtag{Autonomy}
+			\cvtag{Rigor}
+			\cvtag{Teamwork}
+			\par}
+		
+		\divider\smallskip
+		
+		\cvsection{Tech Stack}
+		\cvtag{Python}
+		\cvtag{PyTorch}
+		\cvtag{tensorrt}
+		\cvtag{Scikit-learn}
+		\cvtag{Docker}
+		\cvtag{Jupyter}
+		\cvtag{AWS, GCP}
+		\cvtag{SQL}
+		\cvtag{Git}
+		\cvtag{React Native}
+		\cvtag{TypeScript}
+		\cvtag{Grafana}
+		
+		
+		
+		\cvsection{Languages}
+		
+		\cvskill{French}{5}
+		\divider
+		
+		\cvskill{English}{4}
+		\divider
+		
+		\cvskill{Spanish}{2.5}
+		
+		\medskip
+		
+		\cvsection{Publications}
+		
+		2019 - Despouy, E. et al. - \textit{Clinical Neurophysiology} -  
+		\textbf{Neuronal spiking activity highlights a gradient of epileptogenicity in human tuberous sclerosis lesions}
+		
+		\medskip
+		
+		2019 - Despouy, E. et al. - \textit{Cerebral Cortex} -  
+		\textbf{A Fast Visual Recognition Memory System in Humans Identified Using Intracerebral ERP}  
+		\href{https://academic.oup.com/cercor/advance-article-abstract/doi/10.1093/cercor/bhz287/5671996?redirectedFrom=fulltext}{Link}
+		
+		\medskip
+		
+		2020 - Despouy, E. et al. - \textit{Journal of Neuroscience Methods} -  
+		\textbf{Recording local field potential and neuronal activity with tetrodes in epileptic patients}
+		
+	\end{paracol}
+\end{document}
